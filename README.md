@@ -2,7 +2,7 @@
 
 ### AI/ML Engineer · Full-Stack & Software Developer · B.Tech CE (9.09 CGPA) @ Darshan University
 
-Third-year B.Tech Computer Engineering student in Rajkot, Gujarat, building supervised ML pipelines, NLP entity-resolution workflows, multimodal AI apps, and full-stack web systems with **Python, scikit-learn, OpenCV, Gemini AI, FastAPI, React, C#, ASP.NET Core, Entity Framework Core, SQL Server, and MySQL**[cite: 2].
+Third-year B.Tech Computer Engineering student in Rajkot, Gujarat, building supervised ML pipelines, NLP entity-resolution workflows, multimodal AI apps, and full-stack web systems with **Python, scikit-learn, OpenCV, Gemini AI, FastAPI, React, C#, ASP.NET Core, Entity Framework Core, SQL Server, and MySQL**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kavya-vyas-2305a4345)
 [![GitHub](https://img.shields.io/badge/GitHub-Kavya081106-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kavya081106)
@@ -34,18 +34,18 @@ Third-year B.Tech Computer Engineering student in Rajkot, Gujarat, building supe
 
 ### 🚀 Featured Projects
 
-* **Patient Case-Taking System (Smart India Hackathon)** — AI-powered clinical intake platform built with **FastAPI, React, Gemini AI, OpenCV, and MySQL** to digitize and structure patient case histories, parse medical documents, and organize symptoms[cite: 2].
-* **LoanGuard ML Credit Risk Prediction** — Supervised classification pipelines (**Logistic Regression, Random Forest**) in **Python, scikit-learn, pandas, and NumPy** achieving **89% classification accuracy** through data cleaning, feature engineering, and hyperparameter tuning[cite: 2].
-* **Amazon ML Challenge 2026 Entity Resolution (Unstop 72-Hour Hackathon)** — Automated text-similarity and entity-matching pipeline in **Python** for NLP and entity resolution under a 72-hour sprint[cite: 2].
-* **Student Project Management System** — Full-stack academic tracking platform using **C#, ASP.NET Core Web API, Entity Framework Core, and SQL Server** to manage project teams, milestones, and faculty evaluations[cite: 2].
-* **Expense Manager Backend & Flipkart Clone (React)** — Modular RESTful Expense Manager backend API for transaction tracking and a responsive React e-commerce frontend with catalog filtering and cart state management[cite: 2].
+* **Patient Case-Taking System (Smart India Hackathon)** — AI-powered clinical intake platform built with **FastAPI, React, Gemini AI, OpenCV, and MySQL** to digitize and structure patient case histories, parse medical documents, and organize symptoms.
+* **LoanGuard ML Credit Risk Prediction** — Supervised classification pipelines (**Logistic Regression, Random Forest**) in **Python, scikit-learn, pandas, and NumPy** achieving **89% classification accuracy** through data cleaning, feature engineering, and hyperparameter tuning.
+* **Amazon ML Challenge 2026 Entity Resolution (Unstop 72-Hour Hackathon)** — Automated text-similarity and entity-matching pipeline in **Python** for NLP and entity resolution under a 72-hour sprint.
+* **Student Project Management System** — Full-stack academic tracking platform using **C#, ASP.NET Core Web API, Entity Framework Core, and SQL Server** to manage project teams, milestones, and faculty evaluations.
+* **Expense Manager Backend & Flipkart Clone (React)** — Modular RESTful Expense Manager backend API for transaction tracking and a responsive React e-commerce frontend with catalog filtering and cart state management.
 
 ---
 
 ### 🎓 Experience & Highlights
 
-* **Teaching Assistant (3-Time Appointee) — Darshan University** — Mentored B.Tech, BCA, and Diploma cohorts in **.NET Development (C#), DBMS-I, and DBMS-II (SQL)** across relational schema normalization, SQL querying, debugging, and practical lab evaluations[cite: 3].
-* **Certifications & Community** — AWS Gujarat Students Builder Week & Cloud Learning Community, Smart India Hackathon (SIH) Participant, and NPTEL certifications in *Cybersecurity and Ethical Hacking* and *Developing Soft Skills and Personality*[cite: 2, 3].
+* **Teaching Assistant (3-Time Appointee) — Darshan University** — Mentored B.Tech, BCA, and Diploma cohorts in **.NET Development (C#), DBMS-I, and DBMS-II (SQL)** across relational schema normalization, SQL querying, debugging, and practical lab evaluations.
+* **Certifications & Community** — AWS Gujarat Students Builder Week & Cloud Learning Community, Smart India Hackathon (SIH) Participant, and NPTEL certifications in *Cybersecurity and Ethical Hacking* and *Developing Soft Skills and Personality*.
 
 ---
 
