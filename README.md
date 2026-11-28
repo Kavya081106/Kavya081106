@@ -2,7 +2,7 @@
 
 ### AI/ML Engineer · Full-Stack & Software Developer · B.Tech CE (9.09 CGPA) @ Darshan University
 
-Third-year B.Tech Computer Engineering student in Rajkot, Gujarat, building supervised ML pipelines, NLP entity-resolution workflows, multimodal AI apps, and full-stack web systems with **Python, scikit-learn, OpenCV, Gemini AI, FastAPI, React, C#, ASP.NET Core, Entity Framework Core, SQL Server, and MySQL**[cite: 2].
+Third-year B.Tech Computer Engineering student in Rajkot, Gujarat, building supervised ML pipelines, NLP entity-resolution workflows, multimodal AI apps, and full-stack web systems with **Python, scikit-learn, OpenCV, Gemini AI, FastAPI, React, C#, ASP.NET Core, Entity Framework Core, SQL Server, and MySQL**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kavya-vyas-2305a4345)
 [![GitHub](https://img.shields.io/badge/GitHub-Kavya081106-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kavya081106)
